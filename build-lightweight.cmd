@@ -1,0 +1,1 @@
+dotnet publish ".\ULAI.csproj" -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=None -p:DebugSymbols=false -o ".\publish\ULAI-lightweight-win-x64"
